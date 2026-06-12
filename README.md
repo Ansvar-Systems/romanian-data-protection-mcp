@@ -14,16 +14,16 @@ Built by [Ansvar Systems](https://ansvar.eu) -- Stockholm, Sweden
 
 ## Quick Start
 
-### Use Remotely (No Install Needed)
+### Use Remotely (via Ansvar Gateway, OAuth)
 
-> Connect directly to the hosted version -- zero dependencies, nothing to install.
+> Connect via the Ansvar Gateway with OAuth — your client completes the OAuth flow on first connect. A free tier is available; sign up at [ansvar.eu](https://ansvar.eu).
 
-**Endpoint:** `https://mcp.ansvar.eu/romanian-data-protection/mcp`
+**Endpoint:** `https://gateway.ansvar.eu/mcp`
 
 | Client | How to Connect |
 |--------|---------------|
 | **Claude.ai** | Settings > Connectors > Add Integration > paste URL |
-| **Claude Code** | `claude mcp add romanian-data-protection-mcp --transport http https://mcp.ansvar.eu/romanian-data-protection/mcp` |
+| **Claude Code** | `claude mcp add ansvar-gateway --transport http https://gateway.ansvar.eu/mcp` |
 | **Claude Desktop** | Add to config (see below) |
 | **GitHub Copilot** | Add to VS Code settings (see below) |
 
@@ -32,9 +32,9 @@ Built by [Ansvar Systems](https://ansvar.eu) -- Stockholm, Sweden
 ```json
 {
   "mcpServers": {
-    "romanian-data-protection-mcp": {
+    "ansvar-gateway": {
       "type": "url",
-      "url": "https://mcp.ansvar.eu/romanian-data-protection/mcp"
+      "url": "https://gateway.ansvar.eu/mcp"
     }
   }
 }
@@ -45,9 +45,9 @@ Built by [Ansvar Systems](https://ansvar.eu) -- Stockholm, Sweden
 ```json
 {
   "github.copilot.chat.mcp.servers": {
-    "romanian-data-protection-mcp": {
+    "ansvar-gateway": {
       "type": "http",
-      "url": "https://mcp.ansvar.eu/romanian-data-protection/mcp"
+      "url": "https://gateway.ansvar.eu/mcp"
     }
   }
 }
@@ -202,7 +202,7 @@ National regulatory authority data for 29 EU/EFTA countries across financial reg
 
 Specialized compliance domains: [EU Regulations](https://github.com/Ansvar-Systems/EU_compliance_MCP), [Security Frameworks](https://github.com/Ansvar-Systems/security-frameworks-mcp), [Automotive Cybersecurity](https://github.com/Ansvar-Systems/Automotive-MCP), [OT/ICS Security](https://github.com/Ansvar-Systems/ot-security-mcp), [Sanctions](https://github.com/Ansvar-Systems/Sanctions-MCP), and more.
 
-Browse the full fleet at [mcp.ansvar.eu](https://mcp.ansvar.eu).
+Browse the full fleet at [ansvar.eu](https://ansvar.eu) (access via the Ansvar Gateway, OAuth).
 
 ---
 
